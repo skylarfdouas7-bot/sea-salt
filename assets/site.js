@@ -176,6 +176,9 @@
     table: 'Hi, a table for 2 at 19:30 tonight, please.'
   };
   function wa(text) { waMsg.textContent = text; openDlg(waDlg); }
+  // sample number: show what a call would do instead of dialling
+  var callDlg = $('[data-call-dlg]');
+  document.addEventListener('click', function (e) { if (e.target.closest('[data-call]')) { e.preventDefault(); openDlg(callDlg); } });
   document.addEventListener('click', function (e) {
     var b = e.target.closest('[data-wa]'); if (!b) return;
     var k = b.getAttribute('data-wa'), t = MSG[k];
