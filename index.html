@@ -1,0 +1,694 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sea Salt Guesthouse · Negombo, Sri Lanka (sample website)</title>
+<meta name="description" content="Sample website: a family guesthouse by the sea in Negombo, 25 minutes from Colombo airport. Six rooms, breakfast included, free airport pickup when you book direct.">
+<meta name="theme-color" content="#F6F1E8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/fly/dd/f001.webp" media="(min-width: 700px)">
+<link rel="preload" as="image" href="assets/fly/m/f001.webp" media="(max-width: 699px)">
+<link rel="stylesheet" href="assets/site.css?v=8">
+<script>
+  /* light mode for weak phones, data saver or reduced motion: decided before paint */
+  (function () {
+    var c = navigator.connection || {}, rm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var slow = c.saveData || /(^|-)2g$/.test(c.effectiveType || '') || (navigator.deviceMemory && navigator.deviceMemory < 2);
+    if (rm || slow) document.documentElement.classList.add('lite');
+    document.documentElement.classList.add('js');
+  })();
+</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></symbol>
+  <symbol id="i-van" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M3 16V8a2 2 0 0 1 2-2h9l4 4h1a2 2 0 0 1 2 2v4h-2M3 16h2m4 0h6M14 6v4h5"/><circle cx="7" cy="16.5" r="1.8" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="16.5" r="1.8" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-coco" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M5 11h14a7 7 0 0 1-14 0Zm7-3 3-5m-6 6 .5-1.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9Z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path stroke="currentColor" stroke-width="1.6" d="M3 10h18M7 15h4"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 3 5 6v5.5c0 4.3 3 7.7 7 9.5 4-1.8 7-5.2 7-9.5V6Z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="m9 12 2.2 2.2L15.5 10"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M7 3h7l4 4v14H7Z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M14 3v4h4M9.5 12h5M9.5 15.5h5"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M3 12V4h8l10 10-8 8Z"/><circle cx="7.5" cy="8.5" r="1.3" fill="currentColor"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24"><path fill="currentColor" d="M21 15.5v-2l-8-5V3.8a1.5 1.5 0 0 0-3 0v4.7l-8 5v2l8-2.5V18l-2 1.5V21l3.5-1 3.5 1v-1.5L13 18v-5Z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-5-5 5 5-5 5"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M3.5 10h17M8 3v4m8-4v4"/></symbol>
+</svg>
+
+<!-- §0 demo strip -->
+<div class="demo" role="note">
+  <p><strong>Sample website.</strong> Sea Salt Guesthouse is a made-up place<span class="demo__long">, built to show what a guesthouse website can do. Prices, reviews and contact details are examples</span>.</p>
+  <div class="demo__btns">
+    <button class="demo__tour" type="button" data-tour-start>Owner? Take the 1-minute tour</button>
+    <a class="demo__get" href="https://wa.me/94728728483?text=Hi!%20I%20saw%20the%20Sea%20Salt%20sample%20website.%20I'd%20like%20one%20for%20my%20guesthouse." target="_blank" rel="noopener">Get one for your place</a>
+  </div>
+</div>
+
+<!-- §1 header -->
+<header class="hd" data-hd>
+  <a class="hd__logo" href="#top" aria-label="Sea Salt Guesthouse, back to top">
+    <span class="hd__name">Sea Salt</span><span class="hd__sub">Guesthouse · Negombo</span>
+  </a>
+  <nav class="hd__nav" aria-label="Main">
+    <a href="#rooms">Rooms</a><a href="#food">Food</a><a href="#explore">Explore</a><a href="#reviews">Reviews</a><a href="#getting-here">Getting here</a><a href="#faq">FAQ</a>
+  </nav>
+  <div class="hd__tools">
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" aria-pressed="true">EN</button>
+      <button type="button" disabled title="Russian version coming soon">RU</button>
+      <button type="button" disabled title="German version coming soon">DE</button>
+    </div>
+    <label class="cur"><span class="sr">Currency</span>
+      <select data-currency>
+        <option value="USD">USD $</option><option value="EUR">EUR €</option><option value="GBP">GBP £</option><option value="INR">INR ₹</option><option value="RUB">RUB ₽</option>
+      </select>
+    </label>
+    <button class="btn btn--wa hd__book" type="button" data-wa="general"><svg><use href="#i-wa"/></svg>Book on WhatsApp</button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- §2 hero with the fly-in from the sea -->
+<section class="hero" id="hero" data-fly>
+  <div class="hero__stick">
+    <div class="hero__media" aria-hidden="true">
+      <canvas class="hero__canvas" data-fly-canvas></canvas>
+      <picture class="hero__end" data-fly-end>
+        <source media="(max-width: 699px)" srcset="assets/img/02-hero-phone-800.webp">
+        <img src="assets/img/01-hero-wide.webp" alt="" width="1448" height="1086">
+      </picture>
+      <div class="hero__shade"></div>
+    </div>
+    <div class="hero__in wrap">
+      <div class="hero__copy" data-tour="hero">
+        <p class="kicker">Family guesthouse · Negombo, Sri Lanka · since 2009</p>
+        <h1 class="hero__h"><span class="l">Your first night</span> <span class="l">in Sri Lanka,</span> <span class="l">by the sea.</span></h1>
+        <p class="hero__p">Six rooms, 2 minutes' walk from Negombo beach and <strong>25 minutes from Colombo airport (CMB)</strong>. We'll meet you at arrivals.</p>
+      </div>
+      <form class="book" id="bookForm" data-book data-tour="book" autocomplete="off">
+        <div class="book__row">
+          <label class="f"><span>Check-in</span><input type="date" name="in" required></label>
+          <label class="f"><span>Check-out</span><input type="date" name="out" required></label>
+        </div>
+        <div class="book__row">
+          <label class="f"><span>Adults</span><select name="ad"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+          <label class="f"><span>Children</span><select name="ch"><option selected>0</option><option>1</option><option>2</option><option>3</option></select></label>
+        </div>
+        <details class="book__more">
+          <summary>Room and flight (optional)</summary>
+          <div class="book__row">
+            <label class="f"><span>Room</span><select name="room" data-room-select><option value="">Any room</option></select></label>
+            <label class="f"><span>Flight no.</span><input type="text" name="flight" placeholder="e.g. UL 504" maxlength="10"></label>
+          </div>
+        </details>
+        <button class="btn btn--wa btn--big" type="submit"><svg><use href="#i-wa"/></svg>Check dates on WhatsApp</button>
+        <p class="book__note">We reply within 1 hour, 7:00–22:00 Sri Lanka time.</p>
+        <p class="book__perk"><svg><use href="#i-van"/></svg><span><strong>Book direct: free airport pickup</strong> on stays of 2+ nights.</span></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- book-direct perks + trust row -->
+<section class="direct" id="direct" data-tour="perks">
+  <div class="wrap direct__in">
+    <div class="direct__perks">
+      <h2 class="direct__h">Book direct and get</h2>
+      <ul>
+        <li><svg><use href="#i-van"/></svg><span><strong>Free airport pickup</strong> (stays of 2+ nights)</span></li>
+        <li><svg><use href="#i-coco"/></svg><span><strong>A welcome king coconut</strong> when you arrive</span></li>
+        <li><svg><use href="#i-clock"/></svg><span><strong>Late check-out until 13:00</strong>, free when the room is free</span></li>
+      </ul>
+      <p class="direct__note">Booking sites don't give you these.</p>
+    </div>
+    <ul class="trust">
+      <li><a href="#reviews"><svg class="star"><use href="#i-star"/></svg><strong>4.5</strong> Google · 214 reviews</a></li>
+      <li><a href="#reviews"><strong>9.1</strong> Booking.com · 386 reviews</a></li>
+      <li>Free cancellation up to 7 days</li>
+      <li>20% deposit by card</li>
+      <li>Family-run since 2009</li>
+    </ul>
+    <p class="scarce">Only 6 rooms. December to March fills up early.</p>
+  </div>
+</section>
+
+<!-- §3 welcome -->
+<section class="welcome wrap rv">
+  <p class="eyebrow">Ayubowan</p>
+  <h2 class="h2">Welcome to Sea Salt.</h2>
+  <p class="lead">We're a small family guesthouse on a quiet lane off Poruthota Road. At the end of the lane is the sea, and breakfast is on the terrace. Many guests stay with us on their first and last nights in Sri Lanka. Plenty come back to stay longer.</p>
+</section>
+
+<!-- §4 story -->
+<section class="story" id="story" data-story>
+  <div class="story__stick">
+    <div class="story__track" data-story-track>
+      <article class="story__intro">
+        <img src="assets/img/03-family-800.webp" alt="Nimal, Shiromi and their daughter Tharu on the front steps by the blue gate" width="533" height="800" loading="lazy">
+        <div>
+          <p class="eyebrow">Our story</p>
+          <h2 class="h2">Since 2009, one room at a time</h2>
+          <p>Nimal grew up in a fishing family in Negombo. Every morning his father came home from the sea smelling of salt and smoke. That's where our name comes from.</p>
+          <p>Nimal cooked in Colombo hotel kitchens for 15 years. Shiromi taught English at the village school. In 2009 they turned two rooms of the family house into guest rooms. Today there are six. The rooms are new, but the welcome hasn't changed: a cold king coconut when you arrive, and help with anything you need.</p>
+          <blockquote>"We want you to feel like you're staying with family, not in a hotel."<cite>Nimal &amp; Shiromi Fernando</cite></blockquote>
+        </div>
+      </article>
+      <article class="chap"><img src="assets/img/04-story-2009-800.webp" alt="The old single-storey family house in 2009" width="800" height="600" loading="lazy"><p class="chap__y">2009</p><p>Two rooms in the family house.</p></article>
+      <article class="chap"><img src="assets/img/05-story-2016-800.webp" alt="The house growing in 2016, with the new pool" width="800" height="600" loading="lazy"><p class="chap__y">2016</p><p>The pool and the rooftop.</p></article>
+      <article class="chap"><img src="assets/img/06-story-today-800.webp" alt="The finished guesthouse at dusk with lights on" width="800" height="600" loading="lazy"><p class="chap__y">Today</p><p>Six rooms, and guests from 40 countries.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- §5 rooms -->
+<section class="rooms" id="rooms">
+  <div class="wrap">
+    <header class="sec-h rv">
+      <p class="eyebrow">Rooms</p>
+      <h2 class="h2">Six rooms, four kinds</h2>
+      <p class="lead">All with air conditioning, hot water and breakfast for two. Prices are per room per night, in US dollars, and <strong>include breakfast, Wi-Fi and all taxes</strong>.</p>
+      <p class="small muted">High season: 1 Nov – 30 Apr. Low season: 1 May – 31 Oct (monsoon: cheaper rooms, rougher sea).</p>
+    </header>
+
+    <div class="finder rv" data-finder>
+      <p class="finder__h">Find your room in 2 taps</p>
+      <div class="finder__q">
+        <span>Who's coming?</span>
+        <div class="chips" data-q="who"><button type="button" data-v="couple">Couple</button><button type="button" data-v="family">Family</button><button type="button" data-v="friends">Friends</button></div>
+      </div>
+      <div class="finder__q">
+        <span>What matters most?</span>
+        <div class="chips" data-q="want"><button type="button" data-v="sea">Sea view</button><button type="button" data-v="price">Best price</button><button type="button" data-v="stairs">No stairs</button></div>
+      </div>
+      <p class="finder__out" aria-live="polite" data-finder-out></p>
+    </div>
+
+    <div class="rgrid" id="roomGrid" data-room-grid data-tour="rooms"></div>
+
+    <div class="extras rv">
+      <div>
+        <h3 class="h3">Extra guests</h3>
+        <ul class="ticks">
+          <li>Extra adult on a sofa bed or extra bed (Family Room and Rooftop Suite only): <span class="price" data-usd="15"></span> a night, breakfast included</li>
+          <li>Child aged 6–11: <span class="price" data-usd="8"></span> a night, breakfast included</li>
+          <li>Child under 6 in the parents' bed: free</li>
+          <li>Cot: free</li>
+        </ul>
+      </div>
+      <div class="total" data-tour="price">
+        <h3 class="h3">Total example, no surprises</h3>
+        <p data-total-example></p>
+      </div>
+    </div>
+
+    <div class="incl rv">
+      <div><h3 class="h3">Included</h3>
+        <ul class="ticks">
+          <li>Breakfast for every booked guest</li><li>Fast Wi-Fi (50 Mbps fibre)</li><li>All taxes and service</li><li>Pool, bikes, beach towels</li><li>Filtered drinking water refills</li><li>Book-direct perks: pickup on 2+ nights, king coconut, late check-out to 13:00</li>
+        </ul></div>
+      <div><h3 class="h3">Not included <span class="muted small">(ask on WhatsApp)</span></h3>
+        <ul class="ticks ticks--x">
+          <li>Lunch and dinner</li><li>Airport pickup on 1-night stays (<span class="price" data-usd="15"></span>)</li><li>Tours and day trips</li><li>Laundry (<span class="price" data-usd="5"></span> a bag)</li><li>Late check-out after 13:00</li><li>Drinks from the bar</li>
+        </ul></div>
+    </div>
+
+    <div class="rooms__more rv">
+      <button class="btn btn--line" type="button" data-compare-open>Compare all rooms</button>
+      <button class="btn btn--line" type="button" data-plan-open>See the floor plan</button>
+      <button class="btn btn--wa" type="button" data-wa="room-q"><svg><use href="#i-wa"/></svg>Ask about a room on WhatsApp</button>
+    </div>
+  </div>
+</section>
+
+<!-- §6 gallery -->
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <header class="sec-h rv"><p class="eyebrow">Gallery</p><h2 class="h2">Have a look around</h2></header>
+    <div class="tabs" role="tablist" data-gal-tabs></div>
+  </div>
+  <div class="rail" data-gal-rail tabindex="0" aria-label="Photos, swipe to see more"></div>
+  <p class="wrap small muted rail__hint">Swipe or scroll sideways. Tap a photo to see it bigger.</p>
+</section>
+
+<!-- §7 food -->
+<section class="food" id="food">
+  <div class="wrap food__in">
+    <div class="food__pic rv"><img src="assets/img/u-food-leaf-800.webp" alt="Sri Lankan rice and curry served on a lotus leaf" width="800" height="600" loading="lazy" data-photo="u-food-leaf"></div>
+    <div class="rv">
+      <p class="eyebrow">Food</p>
+      <h2 class="h2">Nimal's kitchen</h2>
+      <p class="lead">Fifteen years in hotel kitchens. Now he cooks for you.</p>
+      <h3 class="h3">Breakfast, included, 7:00–10:30 on the terrace</h3>
+      <ul class="ticks">
+        <li><strong>Sri Lankan:</strong> string hoppers or milk rice, dhal curry, coconut sambol, fruit, Ceylon tea</li>
+        <li><strong>Western:</strong> eggs your way, toast, butter and jam, fruit, coffee</li>
+        <li>Vegetarian, vegan and Indian vegetarian on request</li>
+        <li><strong>Flying early?</strong> Take a free breakfast box, from 4:00</li>
+      </ul>
+      <h3 class="h3">Dinner, 18:30–21:30 <span class="muted small">(tell us by 16:00)</span></h3>
+      <table class="menu">
+        <tr><td>Sri Lankan rice &amp; curry (5 curries)</td><td class="price" data-usd="7"></td></tr>
+        <tr><td>Chicken or vegetable kottu</td><td class="price" data-usd="5"></td></tr>
+        <tr><td>Devilled prawns</td><td class="price" data-usd="10"></td></tr>
+        <tr><td>Fresh seafood platter for 2, from the morning market</td><td class="price" data-usd="24"></td></tr>
+      </table>
+      <p class="small">Drinks: fresh juice <span class="price" data-usd="2"></span> · king coconut <span class="price" data-usd="1"></span> · Lion beer <span class="price" data-usd="4"></span></p>
+      <div class="food__btns">
+        <button class="btn btn--line" type="button" data-wa="table"><svg><use href="#i-wa"/></svg>Book a table</button>
+        <p class="small muted">Non-guests are welcome if they book ahead.</p>
+      </div>
+      <p class="small"><strong>Cooking class:</strong> cook 3 curries with Nimal. 2 hours, <span class="price" data-usd="20"></span> per person, and you eat what you make.</p>
+    </div>
+  </div>
+<div class="wrap"><ul class="dishes rv" aria-label="Dishes from Nimal's kitchen"><li><button class="dish" type="button" data-lb="u-breakfast" data-cap="Sri Lankan breakfast"><img src="assets/img/u-breakfast-800.webp" alt="Sri Lankan breakfast" width="400" height="400" loading="lazy"><strong>Sri Lankan breakfast</strong><span>Hoppers, sambol and curry</span></button></li><li><button class="dish" type="button" data-lb="u-ricecurry" data-cap="Rice & curry"><img src="assets/img/u-ricecurry-800.webp" alt="Rice and curry" width="400" height="400" loading="lazy"><strong>Rice &amp; curry</strong><span>5 curries, every night</span></button></li><li><button class="dish" type="button" data-lb="u-prawns" data-cap="Prawns"><img src="assets/img/u-prawns-800.webp" alt="Prawns" width="400" height="400" loading="lazy"><strong>Prawns</strong><span>Fresh from the market</span></button></li><li><button class="dish" type="button" data-lb="u-platter" data-cap="Seafood platter"><img src="assets/img/u-platter-800.webp" alt="Seafood platter" width="400" height="400" loading="lazy"><strong>Seafood platter</strong><span>For 2, from the morning boats</span></button></li><li><button class="dish" type="button" data-lb="u-coconut" data-cap="King coconut"><img src="assets/img/u-coconut-800.webp" alt="King coconut" width="400" height="400" loading="lazy"><strong>King coconut</strong><span>Cold, on arrival</span></button></li></ul></div>
+
+</section>
+
+<!-- §8 explore + extras -->
+<section class="explore" id="explore">
+  <div class="wrap">
+    <header class="sec-h rv"><p class="eyebrow">Explore</p><h2 class="h2">Negombo, from our door</h2></header>
+  </div>
+  <div class="rail rail--cards" tabindex="0" aria-label="Places nearby, swipe to see more" data-places></div>
+  <div class="wrap">
+    <div class="xtra rv">
+      <h3 class="h3">Priced extras, ask on WhatsApp</h3>
+      <table class="xtable" data-extras></table>
+    </div>
+    <div class="who rv">
+      <h3 class="h3">Who stays with us</h3>
+      <div class="who__grid">
+        <div><h4>Flying in or out</h4><p>25 minutes to the airport, breakfast boxes for early flights, late check-out, and luggage storage while you tour.</p></div>
+        <div><h4>Families</h4><p>The Family Room, a shallow end in the pool, cots and kids' meals.</p></div>
+        <div><h4>Couples</h4><p>The Rooftop Suite, dinner on your own terrace, and sunset 2 minutes away.</p></div>
+        <div><h4>Remote workers</h4><p>50 Mbps fibre, a desk in every room, backup power, and 10% off stays of 7+ nights.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- §9 reviews -->
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <header class="sec-h rv"><p class="eyebrow">Reviews</p><h2 class="h2">What guests say</h2></header>
+    <div class="scores rv" data-tour="reviews">
+      <a class="score" href="https://www.google.com/maps" target="_blank" rel="noopener"><strong>4.5</strong><span class="stars" aria-label="4.5 out of 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg class="half"><use href="#i-star"/></svg></span><span>Google · 214 reviews</span></a>
+      <a class="score" href="https://www.booking.com" target="_blank" rel="noopener"><strong>9.1</strong><span>Booking.com · 386 reviews</span></a>
+      <a class="score" href="https://www.tripadvisor.com" target="_blank" rel="noopener"><strong>4.5</strong><span>TripAdvisor · 152 reviews</span></a>
+    </div>
+    <div class="mention rv" data-bars>
+      <p class="small muted">What guests mention most</p>
+      <div class="bar"><span>The breakfast</span><i style="--w:1"></i><b>128</b></div>
+      <div class="bar"><span>Nimal's airport pickups</span><i style="--w:.75"></i><b>96</b></div>
+      <div class="bar"><span>How clean it is</span><i style="--w:.69"></i><b>88</b></div>
+      <div class="bar"><span>The beach being so close</span><i style="--w:.55"></i><b>71</b></div>
+    </div>
+  </div>
+  <div class="rail rail--quotes" tabindex="0" aria-label="Guest reviews, swipe to see more">
+    <figure class="q"><span class="tag">Sample review</span><p class="q__s">★★★★★</p><blockquote>"Best first night we could have asked for. Nimal picked us up at 2am, and there was a cold drink and a cool room waiting."</blockquote><figcaption><strong>Emma</strong>, United Kingdom · October 2026</figcaption></figure>
+    <figure class="q"><span class="tag">Sample review</span><p class="q__s">★★★★★</p><blockquote>"Shiromi made us proper vegetarian food every day without being asked twice. The kids loved the pool."</blockquote><figcaption><strong>Priya</strong>, India · September 2026</figcaption></figure>
+    <figure class="q"><span class="tag">Sample review</span><p class="q__s">★★★★★</p><blockquote lang="de">"Ruhig, sauber, und das Frühstück auf der Terrasse war jeden Tag ein Highlight."</blockquote><p class="q__t">Quiet, clean, and breakfast on the terrace was a highlight every day.</p><figcaption><strong>Jonas</strong>, Germany · August 2026</figcaption></figure>
+    <figure class="q"><span class="tag">Sample review</span><p class="q__s">★★★★★</p><blockquote lang="ru">"Очень уютно, до моря две минуты. Нимал помог с машиной до Сигирии."</blockquote><p class="q__t">Very cosy, two minutes to the sea. Nimal helped us with a car to Sigiriya.</p><figcaption><strong>Olga</strong>, Russia · July 2026</figcaption></figure>
+    <figure class="q"><span class="tag">Sample review</span><p class="q__s">★★★★☆</p><blockquote>"Lovely family and great food. Our room's Wi-Fi was slow one evening."</blockquote><figcaption><strong>Liam</strong>, Australia · June 2026</figcaption>
+      <div class="q__reply"><strong>Reply from Nimal:</strong> "Thank you, Liam. We had a fibre fault that night and fixed it the next morning. We've since added a second line so it doesn't happen again. Hope to see you back!"</div></figure>
+  </div>
+  <div class="wrap reviews__end rv">
+    <p class="small muted">Award shown as a sample: Booking.com Traveller Review Award 2026.</p>
+    <button class="btn btn--wa" type="button" data-wa="general"><svg><use href="#i-wa"/></svg>Check your dates</button>
+  </div>
+</section>
+
+<!-- §10 getting here -->
+<section class="here" id="getting-here">
+  <div class="wrap">
+    <header class="sec-h rv"><p class="eyebrow">Getting here</p><h2 class="h2">2 minutes to the sea, 25 to the airport</h2></header>
+    <div class="here__grid">
+      <figure class="map rv" data-map>
+        <svg viewBox="0 0 600 420" role="img" aria-labelledby="mapT">
+          <title id="mapT">Map: Sea Salt Guesthouse on Sea Lane, 2 minutes' walk west to the beach; Poruthota Road to the east with an ATM and a supermarket.</title>
+          <rect width="600" height="420" fill="#EFE8DA"/>
+          <path d="M0 0h150c-20 60 18 120-6 190s20 140-4 230H0Z" fill="#BFDCD6"/>
+          <path d="M150 0c-20 60 18 120-6 190s20 140-4 230h34c24-90-16-160 4-230s-14-130 6-190Z" fill="#EAD9B5"/>
+          <path d="M430 0v420" stroke="#fff" stroke-width="18"/>
+          <path d="M184 205h246" stroke="#fff" stroke-width="10"/>
+          <path d="M430 80h170M430 330h170" stroke="#fff" stroke-width="8"/>
+          <path class="map__route" d="M322 205H176" stroke="#1F6F66" stroke-width="4" stroke-dasharray="2 9" stroke-linecap="round" fill="none"/>
+          <g transform="translate(322 205)"><circle r="20" fill="#1F6F66" opacity=".15" class="map__pulse"/><path d="M0-30c-9 0-15 6-15 14 0 11 15 22 15 22s15-11 15-22c0-8-6-14-15-14Z" fill="#1F6F66" class="map__pin"/><circle cy="-16" r="5" fill="#fff"/></g>
+          <g font-family="Figtree, sans-serif" font-size="14" fill="#1E2A2C">
+            <text x="30" y="40" fill="#3E6F69" font-style="italic">Indian Ocean</text>
+            <text x="210" y="192">2 min walk</text>
+            <text x="290" y="250" font-weight="600">Sea Salt</text>
+            <text x="440" y="200" transform="rotate(-90 452 200)" fill="#6A7476">Poruthota Road</text>
+            <text x="470" y="72">ATM · 400 m</text>
+            <text x="470" y="322">Supermarket · 600 m</text>
+            <text x="440" y="406" fill="#6A7476">↓ Airport 25 min</text>
+          </g>
+        </svg>
+        <figcaption class="small muted">Sample map. The real site uses the owner's own location.</figcaption>
+      </figure>
+      <div class="rv">
+        <p class="addr"><svg><use href="#i-pin"/></svg><span>Sea Salt Guesthouse, 18 Sea Lane, off Poruthota Road, Ettukala, Negombo 11500, Sri Lanka <em class="muted">(sample address)</em></span></p>
+        <div class="maps">
+          <a class="btn btn--line" href="https://www.google.com/maps/search/?api=1&amp;query=Poruthota+Road+Ettukala+Negombo" target="_blank" rel="noopener">Google Maps</a>
+          <a class="btn btn--line" href="https://waze.com/ul?q=Poruthota%20Road%20Negombo" target="_blank" rel="noopener">Waze</a>
+          <a class="btn btn--line" href="https://maps.apple.com/?q=Poruthota+Road+Negombo" target="_blank" rel="noopener">Apple Maps</a>
+        </div>
+        <h3 class="h3">From the airport (CMB, Katunayake)</h3>
+        <ul class="ticks">
+          <li>About <strong>14 km, 25 minutes by car</strong> (up to 40 minutes at rush hour)</li>
+          <li><strong>Pickup:</strong> free on direct stays of 2+ nights. Otherwise <span class="price" data-usd="15"></span> by car or <span class="price" data-usd="22"></span> by van.</li>
+          <li>Taxi or PickMe from the airport: about $10–12</li>
+        </ul>
+        <h3 class="h3">From Colombo</h3>
+        <p>1 hour by car, or about 1.5 hours by train to Negombo station plus 10 minutes by tuk-tuk.</p>
+        <h3 class="h3">Nearby</h3>
+        <p class="small">Beach 2 min walk · ATM 400 m · Supermarket 600 m · Pharmacy 700 m · 20+ restaurants and cafés within 1 km · Private hospital 3 km · Negombo District General Hospital 4 km</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- arrival night -->
+  <div class="arrive" id="arrival" data-arrive data-tour="arrival">
+    <div class="arrive__sky" aria-hidden="true"><span class="arrive__moon"></span></div>
+    <div class="wrap">
+      <h3 class="arrive__h rv">Your arrival night</h3>
+      <p class="arrive__clock" aria-hidden="true"><span data-clock>01:40</span><i></i><span data-km>0.0 km</span></p>
+      <div class="arrive__stage">
+        <svg class="arrive__svg arrive__svg--h" viewBox="0 0 1000 240" aria-hidden="true">
+          <defs>
+            <g id="palm"><path d="M0 0 C 2 -14, 4 -26, 8 -38"/><path d="M8 -38 c -8 -2 -16 2 -20 8"/><path d="M8 -38 c 8 -4 16 -2 20 4"/><path d="M8 -38 c -4 -6 -12 -10 -18 -8"/><path d="M8 -38 c 4 -8 12 -10 18 -8"/><path d="M8 -38 c 0 8 -2 14 -6 18"/></g>
+            <radialGradient id="lampGlow"><stop offset="0" stop-color="#FFE9B8" stop-opacity=".95"/><stop offset=".35" stop-color="#F2CF8A" stop-opacity=".45"/><stop offset="1" stop-color="#F2CF8A" stop-opacity="0"/></radialGradient>
+          </defs>
+          <g class="arrive__land">
+            <rect x="-14" y="35" width="130" height="10" rx="3"/>
+            <path class="arrive__runway" d="M-6 40 H 110"/>
+            <g class="arrive__palms"><use href="#palm" x="300" y="234" transform="scale(1)"/><use href="#palm" x="330" y="236"/><use href="#palm" x="690" y="232"/><use href="#palm" x="870" y="228"/><use href="#palm" x="896" y="234"/></g>
+            <path class="arrive__water" d="M445 206 q 10 -5 20 0 t 20 0 t 20 0 M470 218 q 10 -5 20 0 t 20 0 t 20 0 t 20 0 M520 206 q 10 -5 20 0 t 20 0 t 20 0"/>
+            <path class="arrive__gate" d="M952 162 V 122 M988 162 V 122 M948 122 H 992"/>
+            <text x="-6" y="18">Colombo airport</text>
+            <text x="520" y="240" text-anchor="middle">Negombo lagoon</text>
+            <text x="970" y="190" text-anchor="middle">Sea Salt</text>
+          </g>
+          <circle class="arrive__lamp" cx="988" cy="112" r="46" fill="url(#lampGlow)"/>
+          <path class="arrive__track" d="M30 40 C 140 40, 180 150, 260 150 S 420 120, 520 150 S 700 190, 800 150 S 930 130, 970 150" fill="none"/>
+          <path class="arrive__done" d="M30 40 C 140 40, 180 150, 260 150 S 420 120, 520 150 S 700 190, 800 150 S 930 130, 970 150" fill="none"/>
+        </svg>
+        <svg class="arrive__svg arrive__svg--v" viewBox="0 0 120 760" aria-hidden="true">
+          <defs><radialGradient id="lampGlowV"><stop offset="0" stop-color="#FFE9B8" stop-opacity=".95"/><stop offset=".35" stop-color="#F2CF8A" stop-opacity=".45"/><stop offset="1" stop-color="#F2CF8A" stop-opacity="0"/></radialGradient></defs>
+          <circle class="arrive__lamp" cx="60" cy="750" r="54" fill="url(#lampGlowV)"/>
+          <path class="arrive__track" d="M40 10 C 40 90, 70 120, 60 190 S 30 330, 60 380 S 90 520, 60 570 S 40 700, 60 750" fill="none"/>
+          <path class="arrive__done" d="M40 10 C 40 90, 70 120, 60 190 S 30 330, 60 380 S 90 520, 60 570 S 40 700, 60 750" fill="none"/>
+        </svg>
+        <span class="arrive__beam" data-arrive-beam aria-hidden="true"></span>
+        <div class="arrive__icon" data-arrive-icon><svg class="ic-plane"><use href="#i-plane"/></svg><svg class="ic-van"><use href="#i-van"/></svg></div>
+        <ol class="arrive__steps">
+          <li data-at=".1"><strong>You land.</strong> We follow your flight number, so a delay is fine.</li>
+          <li data-at=".28"><strong>Nimal is at arrivals</strong> with a sign with your name on it.</li>
+          <li data-at=".62"><strong>25 minutes later</strong> you're at our gate.</li>
+          <li data-at=".95"><strong>A cold king coconut</strong> and your room ready, any hour.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- §11 safe booking -->
+<section class="safe" id="safe">
+  <div class="wrap">
+    <div class="promise rv" id="promise" data-tour="promise">
+      <div class="seal" aria-hidden="true">
+        <svg viewBox="0 0 160 160"><defs><path id="sealTop" d="M35 106 A52 52 0 1 1 125 106"/><path id="sealBot" d="M27.2 110.5 A61 61 0 0 0 132.8 110.5"/></defs>
+          <circle cx="80" cy="80" r="77" fill="#1F6F66"/><circle cx="80" cy="80" r="70" fill="none" stroke="#F6F1E8" stroke-width="1.2" stroke-dasharray="3 4"/>
+          <g font-family="Figtree, sans-serif" font-size="11" font-weight="700" letter-spacing="2.2" fill="#F6F1E8" text-anchor="middle">
+            <text><textPath href="#sealTop" startOffset="50%">THE SEA SALT PROMISE</textPath></text>
+            <text><textPath href="#sealBot" startOffset="50%">SINCE 2009</textPath></text>
+          </g>
+          <circle cx="31.5" cy="108" r="2" fill="#F6F1E8"/><circle cx="128.5" cy="108" r="2" fill="#F6F1E8"/>
+          <path d="M60 82l13 13 27-29" fill="none" stroke="#F6F1E8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div>
+        <p class="eyebrow">The Sea Salt Promise</p>
+        <h2 class="h2">Room not like the photos? Tell us within your first hour.</h2>
+        <p class="lead">We'll move you to another room, or refund that night. No arguing.</p>
+        <p class="sig">Nimal &amp; Shiromi</p>
+      </div>
+    </div>
+
+    <div class="steps rv">
+      <h3 class="h3">How to book in 4 steps</h3>
+      <ol>
+        <li><b>1</b><strong>WhatsApp us</strong> your dates, or use "Check dates".</li>
+        <li><b>2</b><strong>We confirm within 1 hour</strong>, between 7:00 and 22:00 Sri Lanka time (UTC+5:30).</li>
+        <li><b>3</b><strong>Pay a 20% deposit</strong> through our secure card link. You never transfer money to a personal account.</li>
+        <li><b>4</b><strong>Get your confirmation</strong>, a PDF with your booking number, by email and WhatsApp.</li>
+      </ol>
+    </div>
+
+    <div class="why rv">
+      <h3 class="h3">Why it's safe</h3>
+      <ul>
+        <li><svg><use href="#i-card"/></svg><span><strong>Card payments only</strong>, through a secure bank-run payment page, so your card company protects you. <span class="cards">VISA · Mastercard · AMEX · 🔒 HTTPS</span></span></li>
+        <li><svg><use href="#i-tag"/></svg><span><strong>Small deposit only:</strong> 20% now, the rest when you arrive.</span></li>
+        <li><svg><use href="#i-shield"/></svg><span><strong>The payment is to "Sea Salt Guesthouse"</strong>, the same name as this website.</span></li>
+        <li><svg><use href="#i-doc"/></svg><span><strong>A written confirmation</strong> for every booking.</span></li>
+        <li><svg><use href="#i-star"/></svg><span><strong>Check us first</strong> on <a href="https://www.google.com/maps" target="_blank" rel="noopener">Google</a> · <a href="https://www.booking.com" target="_blank" rel="noopener">Booking.com</a> · <a href="https://www.tripadvisor.com" target="_blank" rel="noopener">TripAdvisor</a></span></li>
+        <li><svg><use href="#i-check"/></svg><span><strong>SLTDA registered</strong>, Reg. No. SAMPLE-0000 <em class="muted">(sample)</em></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- §12 policies -->
+<section class="pol" id="policies">
+  <div class="wrap pol__grid">
+    <div class="rv">
+      <p class="eyebrow">Policies</p>
+      <h2 class="h2">Booking &amp; cancellation, in 5 lines</h2>
+      <ol class="five">
+        <li><strong>Deposit:</strong> 20% of the stay, paid by card link, confirms your booking.</li>
+        <li><strong>Free cancellation</strong> up to 7 days before arrival. You get your full deposit back.</li>
+        <li><strong>Cancel 6 days or less before arrival:</strong> we keep the deposit.</li>
+        <li><strong>No-show:</strong> we keep the deposit.</li>
+        <li><strong>Balance:</strong> paid on arrival, by card or in US dollars, euros or pounds cash.</li>
+      </ol>
+      <p class="small muted">Sri Lankan rules ask foreign guests to pay in foreign currency. Rupees are fine if you show your bank or money-exchange receipt.</p>
+      <h3 class="h3">Times</h3>
+      <ul class="ticks">
+        <li><strong>Check-in</strong> from 14:00. Arriving earlier? Leave your bags and use the pool.</li>
+        <li><strong>Check-out</strong> by 11:00. Late check-out is free until 13:00 when the room is free, or <span class="price" data-usd="15"></span> until 18:00.</li>
+        <li><strong>Late arrival</strong> is fine at any hour. Just send us your flight number.</li>
+      </ul>
+    </div>
+    <div class="rv">
+      <h3 class="h3">House rules</h3>
+      <ul class="ticks">
+        <li>Children of all ages are welcome.</li><li>No smoking inside; the garden terrace is fine.</li><li>Visitors are welcome in the garden and terrace until 21:00.</li><li>Quiet hours are 22:00–7:00.</li><li>No pets.</li><li>Please bring your passport to check-in. Sri Lankan law asks us to record it.</li>
+      </ul>
+      <h3 class="h3">Amenities</h3>
+      <ul class="ticks">
+        <li>Air conditioning, and hot water in every room</li><li>50 Mbps fibre Wi-Fi in every room</li><li>Solar and battery backup keeps the lights, fans and Wi-Fi on in a power cut</li><li>Plunge pool, garden terrace and free bikes</li><li>Free parking for 3 cars, and luggage storage</li><li>A safe in every room, plus free filtered drinking water</li><li>Daily cleaning, fresh towels and beach towels</li>
+      </ul>
+      <p class="small"><strong>We don't have:</strong> a lift, gym or spa.</p>
+      <h3 class="h3">Accessibility</h3>
+      <p>Both Garden Double rooms are on the ground floor, with no steps from the car park. The shower has a low 10 cm step. The other rooms have stairs, and there's no lift. Tell us what you need and we'll help. <button class="link" type="button" data-access-open>Accessibility statement</button></p>
+    </div>
+  </div>
+</section>
+
+<!-- §13 FAQ -->
+<section class="faq" id="faq" data-tour="faq">
+  <div class="wrap">
+    <header class="sec-h rv"><p class="eyebrow">FAQ</p><h2 class="h2">30 answers before you ask</h2></header>
+    <div class="faq__grid">
+      <div class="faq__g rv"><h3 class="h3">Booking &amp; payment</h3>
+        <details><summary>Is the price per person or per room?</summary><p>Per room, per night, with breakfast for 2 included.</p></details>
+        <details><summary>Can I pay in rupees?</summary><p>Sri Lankan rules ask foreign guests to pay in foreign currency. Rupees are fine with your exchange receipt.</p></details>
+        <details><summary>Which cards do you take?</summary><p>Visa, Mastercard and Amex, by secure link or at the desk.</p></details>
+        <details><summary>Is it cheaper than Booking.com?</summary><p>The room price is the same. Booking direct adds free airport pickup (2+ nights), a welcome king coconut, late check-out, and a WhatsApp line straight to us.</p></details>
+        <details><summary>Do you have a minimum stay?</summary><p>No, 1 night is fine. Free pickup starts at 2 nights.</p></details>
+        <details><summary>Do you give long-stay discounts?</summary><p>10% off stays of 7+ nights, 15% off 14+ nights.</p></details>
+        <details><summary>What if my flight is delayed?</summary><p>Send us your flight number. We track it and hold your room all night.</p></details>
+      </div>
+      <div class="faq__g rv"><h3 class="h3">Arrival &amp; airport</h3>
+        <details><summary>How far is the airport?</summary><p>About 25 minutes by car.</p></details>
+        <details><summary>Can I check in at 3am?</summary><p>Yes. Someone is always awake for late flights.</p></details>
+        <details><summary>Can I get a SIM card?</summary><p>Yes, in the airport arrivals hall. We can help you set it up.</p></details>
+        <details><summary>Do I need a visa?</summary><p>Most visitors need an ETA before they fly. Rules change, so check the official site, <a href="https://www.eta.gov.lk" target="_blank" rel="noopener">eta.gov.lk</a>.</p></details>
+        <details><summary>Can you keep my bags while I tour?</summary><p>Yes, free, for as long as you like.</p></details>
+      </div>
+      <div class="faq__g rv"><h3 class="h3">Weather &amp; sea</h3>
+        <details><summary>When is the best time to visit Negombo?</summary><p>November to April: sunny, with a calm sea.</p></details>
+        <details><summary>What about May to October?</summary><p>It's monsoon season. The rain usually comes in short bursts and prices are lower, but the sea is rough and not safe for swimming.</p></details>
+        <details><summary>Is the beach safe for swimming?</summary><p>In season, yes. Follow the red flags, and don't swim after drinking or after dark.</p></details>
+      </div>
+      <div class="faq__g rv"><h3 class="h3">Health &amp; safety</h3>
+        <details><summary>Can I drink the tap water?</summary><p>No. Fill your bottle free from our filtered water.</p></details>
+        <details><summary>Are there mosquitoes?</summary><p>Every room has nets and screens. Use repellent at sunset.</p></details>
+        <details><summary>Is Negombo safe?</summary><p>Yes, it's a friendly town. Use the room safe, and agree the tuk-tuk price first or use the PickMe app.</p></details>
+        <details><summary>Is there a doctor nearby?</summary><p>A private hospital is 3 km away, and we'll drive you there.</p></details>
+      </div>
+      <div class="faq__g rv"><h3 class="h3">Staying here</h3>
+        <details><summary>Is there hot water?</summary><p>Yes, in every room, all day.</p></details>
+        <details><summary>What happens in a power cut?</summary><p>Our solar and battery backup keeps the lights, fans and Wi-Fi on.</p></details>
+        <details><summary>Is the Wi-Fi good enough for video calls?</summary><p>Yes, it's 50 Mbps fibre.</p></details>
+        <details><summary>Can you do vegetarian, vegan or halal food?</summary><p>Yes. Tell us when you book.</p></details>
+        <details><summary>Do you serve alcohol?</summary><p>Beer at the bar, and you're welcome to bring your own wine.</p></details>
+        <details><summary>What plugs do you use?</summary><p>Type D and G, 230V. Adapters are at the desk.</p></details>
+      </div>
+      <div class="faq__g rv"><h3 class="h3">Out &amp; about</h3>
+        <details><summary>Can you book trips and drivers?</summary><p>Yes. Prices are under "Extras". WhatsApp us to book.</p></details>
+        <details><summary>How much should I tip?</summary><p>It's up to you. About 10% in restaurants, and Rs 500–1,000 a day for a driver.</p></details>
+        <details><summary>What should I wear at temples and churches?</summary><p>Cover your shoulders and knees. Take your shoes off at temples.</p></details>
+        <details><summary>Can you help us plan our route around Sri Lanka?</summary><p>Yes. Nimal loves this, so ask him at breakfast.</p></details>
+        <details><summary>Where can I change money?</summary><p>At the airport, or at the bank ATM 400 m away.</p></details>
+      </div>
+    </div>
+    <div class="tips rv">
+      <div><h3 class="h3">Stay longer: our advice</h3>
+        <ul class="ticks"><li><strong>First night:</strong> rest, swim, and have Nimal's seafood dinner.</li><li><strong>Second day:</strong> the fish market at sunrise, the lagoon by boat in the afternoon, and the beach at sunset.</li><li><strong>Last night:</strong> pack, enjoy a late check-out, and take a breakfast box to your early flight.</li></ul>
+        <p class="sig small">"Most guests wish they'd stayed one more night. Negombo is better slow."</p></div>
+      <div><h3 class="h3">What to pack</h3>
+        <ul class="ticks"><li>Light cotton clothes</li><li>Something that covers your shoulders and knees, for temples</li><li>Sunscreen and a hat</li><li>Insect repellent</li><li>Sandals</li><li>A refillable bottle</li><li>A light rain jacket (May–Oct)</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- §14 closing -->
+<section class="close" id="book">
+  <img class="close__bg" src="assets/img/x-beach.webp" alt="" loading="lazy" width="1280" height="960">
+  <div class="close__in wrap rv">
+    <h2 class="close__h">Your room by the sea is waiting.</h2>
+    <p>Book direct: free airport pickup, a king coconut on arrival, and late check-out.</p>
+    <button class="btn btn--wa btn--big" type="button" data-wa="general" data-tour="close"><svg><use href="#i-wa"/></svg>Check dates on WhatsApp</button>
+    <p class="small">Reply within 1 hour · 20% deposit · free cancellation up to 7 days · the Sea Salt Promise</p>
+    <p class="scarce scarce--light">Only 6 rooms. December to March fills up early.</p>
+  </div>
+</section>
+
+<!-- §15 contact -->
+<section class="contact" id="contact">
+  <div class="wrap contact__grid">
+    <div class="rv">
+      <p class="eyebrow">Contact</p>
+      <h2 class="h2">Talk to us</h2>
+      <ul class="clist">
+        <li><span>WhatsApp</span><button class="link" type="button" data-wa="general">+94 70 000 0000</button> <em class="muted small">(sample)</em></li>
+        <li><span>Phone</span>+94 31 000 0000 <em class="muted small">(sample)</em></li>
+        <li><span>Email</span>stay@seasalt-sample.lk <em class="muted small">(sample)</em></li>
+        <li><span>Reply hours</span>7:00–22:00 Sri Lanka time (UTC+5:30). At night, WhatsApp us and we'll reply first thing in the morning.</li>
+      </ul>
+    </div>
+    <form class="cform rv" data-cform>
+      <h3 class="h3">No WhatsApp? Send a message</h3>
+      <div class="book__row"><label class="f"><span>Name</span><input name="name" required autocomplete="name"></label><label class="f"><span>Email</span><input name="email" type="email" required autocomplete="email"></label></div>
+      <div class="book__row"><label class="f"><span>Check-in</span><input type="date" name="in"></label><label class="f"><span>Check-out</span><input type="date" name="out"></label></div>
+      <div class="book__row"><label class="f"><span>Guests</span><input name="guests" inputmode="numeric" placeholder="2 adults"></label><label class="f"><span>Room</span><select name="room" data-room-select><option value="">Any room</option></select></label></div>
+      <label class="f"><span>Flight no. (optional)</span><input name="flight" maxlength="10"></label>
+      <label class="f"><span>Message</span><textarea name="msg" rows="3"></textarea></label>
+      <button class="btn btn--dark" type="submit">Send request</button>
+      <p class="cform__ok" role="status" hidden>Thank you! We'll email you within a few hours. <em class="muted">(Sample site: nothing was sent.)</em></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- §16 footer -->
+<footer class="ft">
+  <div class="wrap ft__grid">
+    <div>
+      <p class="ft__name">Sea Salt</p><p class="muted">Guesthouse · Negombo</p>
+      <p class="small">18 Sea Lane, off Poruthota Road, Ettukala, Negombo 11500, Sri Lanka · <a href="https://www.google.com/maps/search/?api=1&amp;query=Poruthota+Road+Ettukala+Negombo" target="_blank" rel="noopener">Open in Google Maps</a></p>
+      <p class="small">SLTDA Reg. No. SAMPLE-0000</p>
+    </div>
+    <div>
+      <p class="small"><strong>Contact</strong><br>WhatsApp +94 70 000 0000 · Phone +94 31 000 0000 · stay@seasalt-sample.lk <span class="muted">(samples)</span></p>
+      <p class="small"><strong>Follow</strong><br><a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.tripadvisor.com" target="_blank" rel="noopener">TripAdvisor</a> · <a href="https://www.google.com/maps" target="_blank" rel="noopener">Google reviews</a></p>
+      <p class="small"><strong>Stayed with us before?</strong> WhatsApp us "BACK AGAIN" for 10% off your next stay.</p>
+    </div>
+    <div>
+      <p class="small"><button class="link" type="button" data-legal="privacy">Privacy</button> · <button class="link" type="button" data-legal="terms">Terms</button> · <button class="link" type="button" data-access-open>Accessibility</button> · <a href="#policies">Cancellation policy</a></p>
+      <details class="credits small"><summary>Photo credits</summary><div data-credits></div></details>
+      <p class="small">© 2026 Sea Salt Guesthouse.</p>
+    </div>
+  </div>
+  <div class="ft__demo">
+    <p>Sample website made by <strong>Signboard Websites</strong>. Sea Salt Guesthouse is a made-up place.</p>
+    <a class="btn btn--wa" href="https://wa.me/94728728483?text=Hi!%20I%20saw%20the%20Sea%20Salt%20sample%20website.%20I'd%20like%20one%20for%20my%20guesthouse." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Get one for your place</a>
+  </div>
+</footer>
+
+<!-- phone bar -->
+<div class="bar-m" data-tour="bar">
+  <button type="button" class="bar-m__dates" data-sheet-open><svg><use href="#i-cal"/></svg>Check dates</button>
+  <button type="button" class="bar-m__wa" data-wa="general"><svg><use href="#i-wa"/></svg>WhatsApp us</button>
+</div>
+
+<!-- dialogs -->
+<dialog class="dlg dlg--sheet" data-sheet aria-label="Check dates">
+  <button class="dlg__x" type="button" data-close aria-label="Close"><svg><use href="#i-x"/></svg></button>
+  <h2 class="h3">Check your dates</h2>
+  <form class="book book--sheet" data-book autocomplete="off">
+    <div class="book__row"><label class="f"><span>Check-in</span><input type="date" name="in" required></label><label class="f"><span>Check-out</span><input type="date" name="out" required></label></div>
+    <div class="book__row"><label class="f"><span>Adults</span><select name="ad"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label><label class="f"><span>Children</span><select name="ch"><option selected>0</option><option>1</option><option>2</option><option>3</option></select></label></div>
+    <div class="book__row"><label class="f"><span>Room</span><select name="room" data-room-select><option value="">Any room</option></select></label><label class="f"><span>Flight no.</span><input type="text" name="flight" placeholder="optional" maxlength="10"></label></div>
+    <button class="btn btn--wa btn--big" type="submit"><svg><use href="#i-wa"/></svg>Check dates on WhatsApp</button>
+    <p class="book__note">Free airport pickup on direct stays of 2+ nights.</p>
+  </form>
+</dialog>
+
+<dialog class="dlg dlg--wa" data-wa-dlg aria-label="WhatsApp message preview">
+  <button class="dlg__x" type="button" data-close aria-label="Close"><svg><use href="#i-x"/></svg></button>
+  <p class="eyebrow">What the owner gets on WhatsApp</p>
+  <div class="chat"><div class="chat__top"><span class="chat__av">S</span><span><strong>Sea Salt Guesthouse</strong><br><small>usually replies within 1 hour</small></span></div><div class="chat__body"><p class="chat__msg" data-wa-msg></p></div></div>
+  <p class="small">On a real site, this button opens WhatsApp with the message already written. The guest just presses send. No booking software, no monthly fee.</p>
+  <div class="dlg__btns">
+    <a class="btn btn--wa" href="https://wa.me/94728728483?text=Hi!%20I%20saw%20the%20Sea%20Salt%20sample%20website.%20I'd%20like%20one%20for%20my%20guesthouse." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>I want this for my guesthouse</a>
+    <button class="btn btn--line" type="button" data-close>Back to the sample</button>
+  </div>
+</dialog>
+
+<dialog class="dlg dlg--room" data-room-dlg aria-label="Room details"><button class="dlg__x" type="button" data-close aria-label="Close"><svg><use href="#i-x"/></svg></button><div data-room-body></div></dialog>
+<dialog class="dlg dlg--wide" data-compare-dlg aria-label="Compare all rooms"><button class="dlg__x" type="button" data-close aria-label="Close"><svg><use href="#i-x"/></svg></button><h2 class="h3">Compare all rooms</h2><div class="tscroll"><table class="cmp" data-compare></table></div></dialog>
+<dialog class="dlg dlg--wide" data-plan-dlg aria-label="Floor plan"><button class="dlg__x" type="button" data-close aria-label="Close"><svg><use href="#i-x"/></svg></button><h2 class="h3">Floor plan</h2>
+  <svg class="plan" viewBox="0 0 900 300" role="img" aria-label="Floor plan of three floors: ground floor with two Garden Doubles and the Family Room; first floor with two Sea View Doubles; second floor with the Rooftop Suite and roof terrace.">
+    <g font-family="Figtree, sans-serif" font-size="13" fill="#1E2A2C">
+      <text x="20" y="24" font-weight="700">Ground floor · no steps</text><text x="320" y="24" font-weight="700">First floor · 14 steps</text><text x="620" y="24" font-weight="700">Second floor · 28 steps</text>
+      <g fill="#FFFDF9" stroke="#1E2A2C" stroke-width="1.5">
+        <rect x="20" y="40" width="130" height="110"/><rect x="150" y="40" width="130" height="110"/><rect x="20" y="150" width="260" height="120"/>
+        <rect x="320" y="40" width="130" height="150"/><rect x="450" y="40" width="130" height="150"/><rect x="320" y="190" width="260" height="80" fill="#BFDCD6"/>
+        <rect x="620" y="40" width="160" height="230"/><rect x="780" y="40" width="100" height="230" fill="#EAD9B5"/>
+      </g>
+      <text x="32" y="100">Garden Double</text><text x="162" y="100">Garden Double</text><text x="100" y="215">Family Room</text>
+      <text x="332" y="120">Sea View Double</text><text x="462" y="120">Sea View Double</text><text x="395" y="236">Balconies · sea side</text>
+      <text x="645" y="160">Rooftop Suite</text><text x="790" y="160">Roof terrace</text>
+    </g>
+  </svg>
+  <p class="small muted">Simple drawing, not to scale.</p>
+</dialog>
+<dialog class="dlg dlg--img" data-lightbox aria-label="Photo"><button class="dlg__x" type="button" data-close aria-label="Close"><svg><use href="#i-x"/></svg></button><img alt="" data-lb-img><p class="small" data-lb-cap></p></dialog>
+<dialog class="dlg" data-text-dlg aria-label="Information"><button class="dlg__x" type="button" data-close aria-label="Close"><svg><use href="#i-x"/></svg></button><div data-text-body></div></dialog>
+
+<!-- owner tour -->
+<div class="tour" data-tour-layer hidden>
+  <div class="tour__spot" data-tour-spot></div>
+  <div class="tour__card" data-tour-card role="dialog" aria-live="polite" aria-label="Owner tour">
+    <p class="tour__n" data-tour-n></p>
+    <p class="tour__t" data-tour-t></p>
+    <div class="tour__btns"><button type="button" class="link" data-tour-skip>Skip tour</button><span data-tour-extra></span><button type="button" class="btn btn--dark" data-tour-next>Next</button></div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js" defer></script>
+<script src="assets/credits.js?v=2" defer></script>
+<script src="assets/site.js?v=6" defer></script>
+</body>
+</html>
