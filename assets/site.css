@@ -563,3 +563,6 @@ section { position: relative; }
 @media (prefers-reduced-motion: reduce) { .callcard__ic { animation: none; } }
 .dlg .eyebrow { padding-right: 48px; }
 .bar-m button { white-space: nowrap; padding: 0 8px; font-size: 15px; gap: 6px; }
+
+/* coming back from above: rise in from the top instead of the bottom */
+.js .rv.from-top:not(.in) { transform: translateY(-24px); }

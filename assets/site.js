@@ -292,10 +292,20 @@
   }
 
   /* ---------- reveals ---------- */
-  var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) {
-    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  // plays every time: in when it comes into view, reset once it is fully off screen,
+  // so it animates again whether you scroll down or back up
+  var IO = 'IntersectionObserver' in window;
+  var io = IO ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) e.target.classList.add('in'); });
   }, { rootMargin: '0px 0px -12% 0px' }) : null;
-  $$('.rv, .room').forEach(function (el) { if (io && !LITE) io.observe(el); else el.classList.add('in'); });
+  var ioOut = IO ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (e.isIntersecting) return;
+      e.target.classList.remove('in');
+      e.target.classList.toggle('from-top', e.boundingClientRect.top < 0);
+    });
+  }) : null;
+  $$('.rv, .room').forEach(function (el) { if (io && !LITE) { io.observe(el); ioOut.observe(el); } else el.classList.add('in'); });
 
   /* ---------- hero: fly in from the sea (scroll-scrubbed frames) ---------- */
   var hero = $('[data-fly]'), canvas = $('[data-fly-canvas]'), endPic = $('[data-fly-end]');
