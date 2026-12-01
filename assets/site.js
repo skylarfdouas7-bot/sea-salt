@@ -491,4 +491,97 @@
     if (e.key === 'ArrowRight') $('[data-tour-next]').click();
     if (e.key === 'ArrowLeft' && ti > 0) tourGo(ti - 1);
   });
+
+  /* ---------- text motion: words, lines, letters, stars, markers, counters ---------- */
+  // every piece replays like the reveals: on when it comes into view, reset once fully off screen
+  var TM = io && !LITE;
+  function watch(el) { if (TM) { io.observe(el); ioOut.observe(el); } else el.classList.add('in'); }
+  function inDlg(el) { return !!el.closest('dialog'); }
+  // wrap each word of el's text (keeping <em>, <strong> etc.) in spans; cb(span) styles it
+  function splitWords(el, outer, inner, cb) {
+    Array.prototype.slice.call(el.childNodes).forEach(function (n) {
+      if (n.nodeType === 1) { if (n.tagName !== 'BR' && n.tagName !== 'svg') splitWords(n, outer, inner, cb); return; }
+      if (n.nodeType !== 3 || !n.nodeValue.trim()) return;
+      var frag = document.createDocumentFragment();
+      n.nodeValue.split(/(\s+)/).forEach(function (part) {
+        if (!part) return;
+        if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(part)); return; }
+        var s = document.createElement('span'); s.className = inner; s.textContent = part;
+        if (outer) { var o = document.createElement('span'); o.className = outer; o.appendChild(s); frag.appendChild(o); } else frag.appendChild(s);
+        cb(s);
+      });
+      n.parentNode.replaceChild(frag, n);
+    });
+  }
+  // 1. headings rise word by word from behind a mask
+  if (TM) $$('.h2, .arrive__h').forEach(function (h) {
+    if (inDlg(h)) return;
+    var i = 0; splitWords(h, 'w', 'wi', function (s) { s.style.setProperty('--i', i++); });
+    watch(h);
+  });
+  // 7. hero headline: each word goes from blur to sharp on load
+  if (!LITE) { var hi = 0; $$('.hero__h .l').forEach(function (l) { splitWords(l, '', 'hb', function (s) { s.style.setProperty('--i', hi++); }); }); }
+  // 4. paragraphs come in line by line
+  var leads = $$('.lead').filter(function (p) { return !inDlg(p); });
+  function markLines() {
+    leads.forEach(function (p) {
+      var top = null, line = -1;
+      $$('.lw', p).forEach(function (w) { var t = w.offsetTop; if (top === null || t > top + 4) { top = t; line++; } w.style.setProperty('--l', line); });
+    });
+  }
+  if (TM) {
+    leads.forEach(function (p) { splitWords(p, '', 'lw', function () {}); watch(p); });
+    markLines();
+    var lt; addEventListener('resize', function () { clearTimeout(lt); lt = setTimeout(markLines, 150); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(markLines);
+  }
+  // 5. eyebrows: a short line draws out, then the letters fade in
+  $$('.eyebrow').forEach(function (e) {
+    if (inDlg(e)) return;
+    e.classList.add('ey');
+    if (TM) {
+      var txt = e.textContent, vis = document.createElement('span'), sr = document.createElement('span');
+      vis.setAttribute('aria-hidden', 'true'); sr.className = 'vh'; sr.textContent = txt;
+      txt.split('').forEach(function (c, k) { var s = document.createElement('span'); s.className = 'ch'; s.textContent = c; s.style.setProperty('--c', k); vis.appendChild(s); });
+      e.textContent = ''; e.appendChild(vis); e.appendChild(sr);
+    }
+    watch(e);
+  });
+  // 6. stars fill one by one (review stars and the Google score stars)
+  $$('.q__s').forEach(function (q) {
+    if (TM) { var t = q.textContent; q.textContent = ''; t.split('').forEach(function (c, k) { var s = document.createElement('span'); s.className = 'st'; s.textContent = c; s.style.setProperty('--c', k); q.appendChild(s); }); }
+    watch(q);
+  });
+  $$('.stars').forEach(function (s) { $$('svg', s).forEach(function (v, k) { v.style.setProperty('--c', k); }); watch(s); });
+  // 3. marker swipe under the key selling phrases
+  $$('.hl').forEach(watch);
+  // 2. numbers count up (scores, review counts, years, km, minutes, prices)
+  if (TM) {
+    var ease = function (k) { return 1 - Math.pow(1 - k, 3); };
+    var count = function (el) {
+      if (el._counting) return;
+      var isPrice = el.classList.contains('price'), end, from, dec, t0 = performance.now(), dur = isPrice ? 900 : 1300;
+      if (!isPrice) {
+        end = el._end || (el._end = el.textContent.trim());
+        dec = (end.split('.')[1] || '').length; from = +(el.getAttribute('data-from') || 0);
+      }
+      el._counting = true;
+      (function frame(now) {
+        var k = Math.min(1, (now - t0) / dur), e = ease(k);
+        if (isPrice) {
+          var t = money(+el.getAttribute('data-usd')), n = +(t.match(/[\d,]+/) || ['0'])[0].replace(/,/g, '');
+          el.textContent = k < 1 ? t.replace(/[\d,]+/, Math.round(n * e).toLocaleString('en-US')) : t;
+        } else el.textContent = k < 1 ? (from + (+end - from) * e).toFixed(dec) : end;
+        if (k < 1) requestAnimationFrame(frame); else el._counting = false;
+      })(t0);
+    };
+    var armed = new WeakMap();
+    var cIn = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting && armed.get(e.target) !== false) { armed.set(e.target, false); count(e.target); }
+      });
+    }, { rootMargin: '0px 0px -12% 0px' });
+    var cOut = new IntersectionObserver(function (es) { es.forEach(function (e) { if (!e.isIntersecting) armed.set(e.target, true); }); });
+    $$('[data-count], .price[data-usd]').forEach(function (el) { if (inDlg(el)) return; cIn.observe(el); cOut.observe(el); });
+  }
 })();

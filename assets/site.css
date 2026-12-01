@@ -566,3 +566,34 @@ section { position: relative; }
 
 /* coming back from above: rise in from the top instead of the bottom */
 .js .rv.from-top:not(.in) { transform: translateY(-24px); }
+
+/* ---------- text motion (7) ---------- */
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+[data-count], .price { font-variant-numeric: tabular-nums; }
+/* 1. headings: words rise from behind a mask */
+.w { display: inline-block; overflow: hidden; vertical-align: top; padding: 0 .06em .14em; margin: 0 -.06em -.14em; }
+.wi { display: inline-block; transform: translateY(110%); transition: transform .85s var(--ease); transition-delay: calc(.08s + var(--i) * 55ms); }
+.in .wi { transform: none; }
+/* 7. hero headline: blur to sharp, word by word */
+.hb { display: inline-block; filter: blur(12px); opacity: 0; transition: filter 1s var(--ease), opacity 1s var(--ease); transition-delay: calc(.2s + var(--i) * 110ms); }
+.hero.is-in .hb { filter: none; opacity: 1; }
+/* 4. paragraphs: line by line */
+.lw { display: inline-block; opacity: 0; transform: translateY(.7em); transition: opacity .6s var(--ease), transform .7s var(--ease); transition-delay: calc(.15s + var(--l, 0) * 120ms); }
+.lead.in .lw { opacity: 1; transform: none; }
+/* 5. eyebrows: line draws, then letters fade in */
+.ey::before { content: ''; display: inline-block; width: 28px; height: 1.5px; background: currentColor; vertical-align: middle; margin: 0 10px 2px 0; transform-origin: left; transform: scaleX(0); transition: transform .5s var(--ease); }
+.ey.in::before { transform: none; }
+.ey .ch { opacity: 0; transition: opacity .4s ease; transition-delay: calc(.35s + var(--c) * 22ms); white-space: pre; }
+.ey.in .ch { opacity: 1; }
+/* 6. stars fill one by one */
+.q__s .st { display: inline-block; opacity: .2; transform: scale(.55); transition: opacity .3s ease, transform .5s cubic-bezier(.3, 1.6, .5, 1); transition-delay: calc(.2s + var(--c) * 110ms); }
+.q__s.in .st { opacity: 1; transform: none; }
+.js .stars svg { opacity: .2; transform: scale(.55); transition: opacity .3s ease, transform .5s cubic-bezier(.3, 1.6, .5, 1); transition-delay: calc(.3s + var(--c, 0) * 120ms); }
+.js .stars.in svg { opacity: 1; transform: none; }
+/* 3. sea-green marker swipe under key phrases */
+.hl { --hl: rgba(46, 160, 140, .28); background: linear-gradient(var(--hl), var(--hl)) no-repeat 0 90% / 100% .5em; transition: background-size .9s var(--ease) .35s; padding: 0 .08em; margin: 0 -.08em; }
+.js .hl { background-size: 0% .5em; }
+.js .hl.in { background-size: 100% .5em; }
+.safe .hl, .promise .hl, .arrive.is-night .hl { --hl: rgba(158, 211, 202, .3); }
+.lite .hl { background-size: 100% .5em; }
+@media (prefers-reduced-motion: reduce) { .wi, .hb, .lw, .ch, .st, .stars svg, .hl, .ey::before { transition: none !important; } }

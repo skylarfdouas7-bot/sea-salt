@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/fly/dd/f001.webp" media="(min-width: 700px)">
 <link rel="preload" as="image" href="assets/fly/m/f001.webp" media="(max-width: 699px)">
-<link rel="stylesheet" href="assets/site.css?v=11">
+<link rel="stylesheet" href="assets/site.css?v=12">
 <script>
   /* light mode for weak phones, data saver or reduced motion: decided before paint */
   (function () {
@@ -124,15 +124,15 @@
     <div class="direct__perks">
       <h2 class="direct__h">Book direct and get</h2>
       <ul>
-        <li><svg><use href="#i-van"/></svg><span><strong>Free airport pickup</strong> (stays of 2+ nights)</span></li>
+        <li><svg><use href="#i-van"/></svg><span><strong class="hl">Free airport pickup</strong> (stays of 2+ nights)</span></li>
         <li><svg><use href="#i-coco"/></svg><span><strong>A welcome king coconut</strong> when you arrive</span></li>
         <li><svg><use href="#i-clock"/></svg><span><strong>Late check-out until 13:00</strong>, free when the room is free</span></li>
       </ul>
       <p class="direct__note">Booking sites don't give you these.</p>
     </div>
     <ul class="trust">
-      <li><a href="#reviews"><svg class="star"><use href="#i-star"/></svg><strong>4.5</strong> Google · 214 reviews</a></li>
-      <li><a href="#reviews"><strong>9.1</strong> Booking.com · 386 reviews</a></li>
+      <li><a href="#reviews"><svg class="star"><use href="#i-star"/></svg><strong data-count>4.5</strong> Google · <span data-count>214</span> reviews</a></li>
+      <li><a href="#reviews"><strong data-count>9.1</strong> Booking.com · <span data-count>386</span> reviews</a></li>
       <li>Free cancellation up to 7 days</li>
       <li>20% deposit by card</li>
       <li>Family-run since 2009</li>
@@ -162,8 +162,8 @@
           <blockquote>"We want you to feel like you're staying with family, not in a hotel."<cite>Nimal &amp; Shiromi Fernando</cite></blockquote>
         </div>
       </article>
-      <article class="chap"><img src="assets/img/04-story-2009-800.webp" alt="The old single-storey family house in 2009" width="800" height="600" loading="lazy"><p class="chap__y">2009</p><p>Two rooms in the family house.</p></article>
-      <article class="chap"><img src="assets/img/05-story-2016-800.webp" alt="The house growing in 2016, with the new pool" width="800" height="600" loading="lazy"><p class="chap__y">2016</p><p>The pool and the rooftop.</p></article>
+      <article class="chap"><img src="assets/img/04-story-2009-800.webp" alt="The old single-storey family house in 2009" width="800" height="600" loading="lazy"><p class="chap__y" data-count data-from="1997">2009</p><p>Two rooms in the family house.</p></article>
+      <article class="chap"><img src="assets/img/05-story-2016-800.webp" alt="The house growing in 2016, with the new pool" width="800" height="600" loading="lazy"><p class="chap__y" data-count data-from="2004">2016</p><p>The pool and the rooftop.</p></article>
       <article class="chap"><img src="assets/img/06-story-today-800.webp" alt="The finished guesthouse at dusk with lights on" width="800" height="600" loading="lazy"><p class="chap__y">Today</p><p>Six rooms, and guests from 40 countries.</p></article>
     </div>
   </div>
@@ -175,7 +175,7 @@
     <header class="sec-h rv">
       <p class="eyebrow">Rooms</p>
       <h2 class="h2">Six rooms, four kinds</h2>
-      <p class="lead">All with air conditioning, hot water and breakfast for two. Prices are per room per night, in US dollars, and <strong>include breakfast, Wi-Fi and all taxes</strong>.</p>
+      <p class="lead">All with air conditioning, hot water and breakfast for two. Prices are per room per night, in US dollars, and <strong class="hl">include breakfast, Wi-Fi and all taxes</strong>.</p>
       <p class="small muted">High season: 1 Nov – 30 Apr. Low season: 1 May – 31 Oct (monsoon: cheaper rooms, rougher sea).</p>
     </header>
 
@@ -301,16 +301,16 @@
   <div class="wrap">
     <header class="sec-h rv"><p class="eyebrow">Reviews</p><h2 class="h2">What guests say</h2></header>
     <div class="scores rv" data-tour="reviews">
-      <a class="score" href="https://www.google.com/maps" target="_blank" rel="noopener"><strong>4.5</strong><span class="stars" aria-label="4.5 out of 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg class="half"><use href="#i-star"/></svg></span><span>Google · 214 reviews</span></a>
-      <a class="score" href="https://www.booking.com" target="_blank" rel="noopener"><strong>9.1</strong><span>Booking.com · 386 reviews</span></a>
-      <a class="score" href="https://www.tripadvisor.com" target="_blank" rel="noopener"><strong>4.5</strong><span>TripAdvisor · 152 reviews</span></a>
+      <a class="score" href="https://www.google.com/maps" target="_blank" rel="noopener"><strong data-count>4.5</strong><span class="stars" aria-label="4.5 out of 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg class="half"><use href="#i-star"/></svg></span><span>Google · <span data-count>214</span> reviews</span></a>
+      <a class="score" href="https://www.booking.com" target="_blank" rel="noopener"><strong data-count>9.1</strong><span>Booking.com · <span data-count>386</span> reviews</span></a>
+      <a class="score" href="https://www.tripadvisor.com" target="_blank" rel="noopener"><strong data-count>4.5</strong><span>TripAdvisor · <span data-count>152</span> reviews</span></a>
     </div>
     <div class="mention rv" data-bars>
       <p class="small muted">What guests mention most</p>
-      <div class="bar"><span>The breakfast</span><i style="--w:1"></i><b>128</b></div>
-      <div class="bar"><span>Nimal's airport pickups</span><i style="--w:.75"></i><b>96</b></div>
-      <div class="bar"><span>How clean it is</span><i style="--w:.69"></i><b>88</b></div>
-      <div class="bar"><span>The beach being so close</span><i style="--w:.55"></i><b>71</b></div>
+      <div class="bar"><span>The breakfast</span><i style="--w:1"></i><b data-count>128</b></div>
+      <div class="bar"><span>Nimal's airport pickups</span><i style="--w:.75"></i><b data-count>96</b></div>
+      <div class="bar"><span>How clean it is</span><i style="--w:.69"></i><b data-count>88</b></div>
+      <div class="bar"><span>The beach being so close</span><i style="--w:.55"></i><b data-count>71</b></div>
     </div>
   </div>
   <div class="rail rail--quotes" tabindex="0" aria-label="Guest reviews, swipe to see more">
@@ -364,7 +364,7 @@
         </div>
         <h3 class="h3">From the airport (CMB, Katunayake)</h3>
         <ul class="ticks">
-          <li>About <strong>14 km, 25 minutes by car</strong> (up to 40 minutes at rush hour)</li>
+          <li>About <strong class="hl"><span data-count>14</span> km, <span data-count>25</span> minutes by car</strong> (up to 40 minutes at rush hour)</li>
           <li><strong>Pickup:</strong> free on direct stays of 2+ nights. Otherwise <span class="price" data-usd="15"></span> by car or <span class="price" data-usd="22"></span> by van.</li>
           <li>Taxi or PickMe from the airport: about $10–12</li>
         </ul>
@@ -438,7 +438,7 @@
       <div>
         <p class="eyebrow">The Sea Salt Promise</p>
         <h2 class="h2">Room not like the photos? Tell us within your first hour.</h2>
-        <p class="lead">We'll move you to another room, or refund that night. No arguing.</p>
+        <p class="lead">We'll move you to another room, or refund that night. <strong class="hl">No arguing.</strong></p>
         <p class="sig">Nimal &amp; Shiromi</p>
       </div>
     </div>
@@ -447,7 +447,7 @@
       <h3 class="h3">How to book in 4 steps</h3>
       <ol>
         <li><b>1</b><strong>WhatsApp us</strong> your dates, or use "Check dates".</li>
-        <li><b>2</b><strong>We confirm within 1 hour</strong>, between 7:00 and 22:00 Sri Lanka time (UTC+5:30).</li>
+        <li><b>2</b><strong class="hl">We confirm within 1 hour</strong>, between 7:00 and 22:00 Sri Lanka time (UTC+5:30).</li>
         <li><b>3</b><strong>Pay a 20% deposit</strong> through our secure card link. You never transfer money to a personal account.</li>
         <li><b>4</b><strong>Get your confirmation</strong>, a PDF with your booking number, by email and WhatsApp.</li>
       </ol>
@@ -475,7 +475,7 @@
       <h2 class="h2">Booking &amp; cancellation, in 5 lines</h2>
       <ol class="five">
         <li><strong>Deposit:</strong> 20% of the stay, paid by card link, confirms your booking.</li>
-        <li><strong>Free cancellation</strong> up to 7 days before arrival. You get your full deposit back.</li>
+        <li><strong class="hl">Free cancellation</strong> up to 7 days before arrival. You get your full deposit back.</li>
         <li><strong>Cancel 6 days or less before arrival:</strong> we keep the deposit.</li>
         <li><strong>No-show:</strong> we keep the deposit.</li>
         <li><strong>Balance:</strong> paid on arrival, by card or in US dollars, euros or pounds cash.</li>
@@ -701,6 +701,6 @@
 
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js" defer></script>
 <script src="assets/credits.js?v=2" defer></script>
-<script src="assets/site.js?v=8" defer></script>
+<script src="assets/site.js?v=9" defer></script>
 </body>
 </html>
